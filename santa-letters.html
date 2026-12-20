@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Letter to Santa · 25-12-26</title>
+<meta name="claude:search" content="A minimalist Christmas page called Letter to Santa where friends write a letter on a scalloped cream card with a red envelope behind it. Santa, the page owner, has a private desk to read, star, reply to and delete letters. Cream and deep red palette with a script and bold grotesk lockup, like a designer stationery invitation.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Miss+Fajardose&family=Inter:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E9E4E1;--ink:#3a3f2f;--head:#820000;--muted:#7d6f6b;--paper:#E9E4E1;--paperfill:#F4F0EC;--line:#820000;--btn:#820000;--btnink:#E9E4E1;--env:#820000;--hair:rgba(130,0,0,.25);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#820000;--ink:#E9E4E1;--head:#E9E4E1;--muted:#d3b9b3;--btn:#E9E4E1;--btnink:#820000;--env:#5e0000;--hair:rgba(233,228,225,.3)}}
+:root[data-theme="dark"]{--bg:#820000;--ink:#E9E4E1;--head:#E9E4E1;--muted:#d3b9b3;--btn:#E9E4E1;--btnink:#820000;--env:#5e0000;--hair:rgba(233,228,225,.3)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:Inter,"Helvetica Neue",Arial,sans-serif;font-size:15px;line-height:1.55}
+main{max-width:560px;margin:0 auto;padding:48px 20px 80px}
+header{text-align:center;margin-bottom:36px}
+.script{font-family:"Miss Fajardose","Snell Roundhand",cursive;font-weight:400;color:var(--head);line-height:.9}
+.lockup .script{font-size:clamp(64px,18vw,92px);display:block;margin-bottom:-6px}
+.lockup h1{margin:0;font-weight:800;font-size:clamp(52px,15vw,84px);letter-spacing:-.03em;line-height:.9;color:var(--head)}
+.date{display:flex;align-items:baseline;justify-content:center;gap:14px;margin-top:14px;color:var(--ink);font-weight:500;letter-spacing:.08em;font-size:13px}
+.date .script{font-size:36px;letter-spacing:0}
+.sub{margin:18px 0 0;color:var(--muted);font-size:13px;letter-spacing:.04em}
+.tabs{display:flex;gap:22px;justify-content:center;margin:0 0 28px}
+.tabs[hidden]{display:none}
+.link{font:inherit;background:none;border:0;border-bottom:1px solid transparent;color:var(--muted);padding:2px 0;cursor:pointer;letter-spacing:.14em;text-transform:uppercase;font-size:11px;font-weight:500}
+.link.on{color:var(--head);border-color:var(--head)}
+.stage{position:relative;margin:20px 6px 28px}
+.stage::before{content:"";position:absolute;left:-14px;right:-14px;top:-18px;height:75%;background:linear-gradient(160deg,var(--env),var(--env) 55%,rgba(0,0,0,.22));transform:rotate(-2.2deg);z-index:0}
+.scal{position:relative;padding:40px 34px 34px;z-index:1}
+.scal>svg.bg{position:absolute;inset:0;width:100%;height:100%;z-index:0;overflow:visible}
+.scal>*:not(svg.bg){position:relative;z-index:1}
+.scal,.scal *{color:#3a1010}
+label{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin:0 0 4px;color:#820000}
+.salute{font-family:"Miss Fajardose",cursive;font-size:44px;color:#820000;line-height:1;margin:0 0 10px}
+input,textarea{width:100%;font:inherit;color:#3a1010;background:transparent;border:0;border-bottom:1px solid rgba(130,0,0,.35);border-radius:0;padding:8px 0;outline:none}
+input:focus,textarea:focus{border-bottom-color:#820000}
+textarea{min-height:190px;resize:vertical;line-height:1.7;margin-top:2px}
+::placeholder{color:rgba(58,16,16,.45)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+.note{font-size:11px;color:var(--muted);letter-spacing:.06em}
+.scal .note{color:rgba(58,16,16,.6)}
+button.btn{font:inherit;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;background:var(--btn);color:var(--btnink);border:1px solid var(--btn);padding:11px 22px;cursor:pointer;border-radius:0}
+button.btn.ghost{background:transparent;color:var(--head);border-color:var(--head)}
+button.btn.sm{padding:6px 12px;font-size:10px}
+button.btn:disabled{opacity:.45;cursor:default}
+.scal button.btn{background:#820000;color:#E9E4E1;border-color:#820000}
+.msg{margin-top:14px;font-size:13px;color:#820000;text-align:center}
+.msg.err{font-weight:500}
+.sect{margin-top:40px}
+.cap{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:500}
+.item{border-top:1px solid var(--hair);padding:18px 0}
+.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px;letter-spacing:.08em;color:var(--muted);margin-bottom:8px}
+.meta strong{color:var(--head);font-weight:800;letter-spacing:.04em;font-size:13px}
+.letter{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 14px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.item.new .meta strong::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--head);margin-right:8px}
+.reply{margin:12px 0;padding-left:14px;border-left:2px solid var(--head);white-space:pre-wrap}
+.reply b{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--head);margin-bottom:2px}
+.stats{display:flex;gap:22px;justify-content:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.stats b{color:var(--head);font-weight:800;font-size:15px;letter-spacing:0;margin-right:4px}
+.filters{display:flex;gap:20px;justify-content:center;margin:0 0 8px}
+.dtext{width:100%;min-height:90px;background:transparent;color:var(--ink);border:1px solid var(--hair);padding:10px;margin-top:10px;font:inherit;resize:vertical}
+.empty{text-align:center;color:var(--muted);padding:36px 0;border-top:1px solid var(--hair)}
+main{position:relative;z-index:1}
+.tree{position:fixed;top:0;bottom:0;width:clamp(60px,15vw,190px);z-index:0;pointer-events:none;overflow:hidden}
+.tree.l{left:0}.tree.r{right:0;transform:scaleX(-1)}
+.tree svg{width:100%;height:100%;display:block}
+@media (max-width:700px){.tree{opacity:.3}}
+.music{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:5;background:var(--bg)!important}
+.envl{position:absolute;left:50%;top:38%;width:230px;height:150px;margin-left:-115px;background:#820000;box-shadow:0 0 0 1.5px #E9E4E1,0 10px 28px rgba(0,0,0,.3);z-index:3;opacity:0;pointer-events:none}
+.envl::before{content:"";position:absolute;left:0;right:0;top:0;height:80px;background:#6a0000;clip-path:polygon(0 0,100% 0,50% 100%)}
+.envl::after{content:"";position:absolute;left:50%;top:64px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#E9E4E1}
+.s1 .scal{animation:fold .65s ease-in forwards}
+.s2 .scal,.s3 .scal{opacity:0}
+.s2 .envl{animation:envIn .8s ease-out forwards}
+.s3 .envl{opacity:1;animation:fly .8s ease-in forwards}
+.s4 .scal{animation:appear .7s ease-out}
+@keyframes fold{to{transform:scale(.42) translateY(40px);opacity:0}}
+@keyframes envIn{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+@keyframes fly{to{transform:translateY(-120vh) rotate(8deg) scale(.6);opacity:1}}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.s1 .scal,.s2 .envl,.s3 .envl,.s4 .scal{animation:none}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="cs" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="3.5" height="7" fill="#820000"/><rect x="3.5" width="3.5" height="7" fill="#F4F0EC"/></pattern></defs></svg>
+<div class="tree l" id="treeL" aria-hidden="true"></div>
+<div class="tree r" id="treeR" aria-hidden="true"></div>
+<main>
+<header>
+  <div class="lockup"><span class="script">letter to</span><h1>SANTA</h1></div>
+  <div class="date"><span class="script">Christmas</span><span>25 – 12 – 26</span></div>
+  <p class="sub" id="sub">Write your letter and send it to the North Pole.</p>
+</header>
+
+<div class="tabs" id="tabs" hidden>
+  <button class="link on" id="tabDesk">Santa’s desk</button>
+  <button class="link" id="tabWrite">Write a letter</button>
+</div>
+
+<section id="write">
+  <div class="stage" id="stage"><div class="envl" id="envl" aria-hidden="true"></div>
+    <div class="scal" id="card">
+      <p class="salute">Dear Santa,</p>
+      <label for="text">Your letter</label>
+      <textarea id="text" maxlength="4000" placeholder="This year I have been…"></textarea>
+      <div style="margin-top:22px"><label for="name">From</label>
+      <input id="name" maxlength="60" placeholder="Your name" autocomplete="given-name"></div>
+      <div class="row"><span class="note" id="count">0 / 4000</span><button class="btn" id="send">Send</button></div>
+      <div id="status"></div>
+    </div>
+  </div>
+  <div id="mine"></div>
+</section>
+
+<section id="desk" hidden>
+  <div class="stats" id="stats"></div>
+  <div class="filters" id="filters">
+    <button class="link on" data-f="all">All</button>
+    <button class="link" data-f="new">New</button>
+    <button class="link" data-f="star">Starred</button>
+  </div>
+  <div id="list"></div>
+</section>
+</main>
+<button class="btn sm ghost music" id="music" aria-pressed="false">♪ Music off</button>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NS="http://www.w3.org/2000/svg";
+
+  /* scalloped card edge, drawn to fit the element */
+  function scallop(el){
+    var svg=document.createElementNS(NS,"svg");svg.setAttribute("class","bg");svg.setAttribute("aria-hidden","true");
+    var p=document.createElementNS(NS,"path");p.setAttribute("fill","#F4F0EC");p.setAttribute("stroke","#820000");p.setAttribute("stroke-width","1.5");
+    svg.appendChild(p);el.insertBefore(svg,el.firstChild);
+    function draw(){
+      var w=el.offsetWidth,h=el.offsetHeight;if(!w||!h)return;
+      var b=7,nx=Math.max(3,Math.round((w-2*b)/26)),ny=Math.max(3,Math.round((h-2*b)/26));
+      var sx=(w-2*b)/nx,sy=(h-2*b)/ny,d="M"+b+","+b,i;
+      for(i=0;i<nx;i++)d+="a"+sx/2+","+b+" 0 0 1 "+sx+",0";
+      for(i=0;i<ny;i++)d+="a"+b+","+sy/2+" 0 0 1 0,"+sy;
+      for(i=0;i<nx;i++)d+="a"+sx/2+","+b+" 0 0 1 "+(-sx)+",0";
+      for(i=0;i<ny;i++)d+="a"+b+","+sy/2+" 0 0 1 0,"+(-sy);
+      p.setAttribute("d",d+"z");svg.setAttribute("viewBox","0 0 "+w+" "+h);
+    }
+    draw();
+    if(window.ResizeObserver)new ResizeObserver(draw).observe(el);else window.addEventListener("resize",draw);
+  }
+  scallop($("card"));
+
+  /* vintage fir trees with candles */
+  function rng(s){return function(){s=(s*16807)%2147483647;return (s-1)/2147483646}}
+  function mk(tag,a){var e=document.createElementNS(NS,tag);for(var k in a)e.setAttribute(k,a[k]);return e}
+  function buildTree(seed){
+    var r=rng(seed),W=200,H=1000,svg=mk("svg",{viewBox:"0 0 "+W+" "+H,preserveAspectRatio:"xMinYMin slice"});
+    var greens=["#2f6a35","#3b7a3d","#245529","#1d4a24"],y,i,k;
+    for(y=-30;y<H;y+=58){
+      var tip=75+r()*70;
+      var d="M0,"+y+" L"+(tip*.45)+","+(y+6+r()*10)+" L"+tip+","+(y+32+r()*12)+" L"+(tip*.62)+","+(y+40)+" L"+(tip*.9)+","+(y+58+r()*8)+" L"+(tip*.4)+","+(y+66)+" L0,"+(y+96)+"Z";
+      svg.appendChild(mk("path",{d:d,fill:greens[Math.floor(r()*4)]}));
+      svg.appendChild(mk("path",{d:"M0,"+(y+20)+" L"+(tip*.7)+","+(y+36)+" M0,"+(y+46)+" L"+(tip*.55)+","+(y+60),stroke:"#143619","stroke-width":"2","stroke-linecap":"round",fill:"none",opacity:".6"}));
+    }
+    for(y=40;y<H;y+=112){
+      var x=48+r()*70,fy=y,pts="";
+      for(k=0;k<16;k++){var a=k*Math.PI/8,rad=(k%2?14:30)+r()*4;pts+=(x+Math.cos(a)*rad).toFixed(1)+","+(fy+Math.sin(a)*rad).toFixed(1)+" "}
+      svg.appendChild(mk("polygon",{points:pts,fill:"#F4F0EC",opacity:".95"}));
+      svg.appendChild(mk("rect",{x:x-4.5,y:fy+2,width:9,height:46,fill:"url(#cs)"}));
+      svg.appendChild(mk("path",{d:"M"+x+","+(fy-16)+" q6,10 0,19 q-6,-9 0,-19z",fill:"#820000"}));
+      svg.appendChild(mk("rect",{x:x-13,y:fy+48,width:26,height:5,fill:"#1b1b1b"}));
+      svg.appendChild(mk("path",{d:"M"+(x-30)+","+(fy+70)+" q7,-12 14,0 t14,0 t14,0",stroke:"#161616","stroke-width":"1.5",fill:"none"}));
+    }
+    for(y=50;y<H;y+=85){
+      var sx=140+r()*50,sy=y+r()*30;
+      svg.appendChild(mk("path",{d:"M"+(sx-7)+","+sy+" h14 M"+sx+","+(sy-7)+" v14 M"+(sx-4.5)+","+(sy-4.5)+" l9,9 M"+(sx-4.5)+","+(sy+4.5)+" l9,-9",style:"stroke:var(--head)","stroke-width":"1.2",fill:"none"}));
+    }
+    return svg;
+  }
+  $("treeL").appendChild(buildTree(7));
+  $("treeR").appendChild(buildTree(19));
+
+  /* original music-box loop (starts on tap; browsers block autoplay) */
+  var actx=null,on=false,timer=null,stp=0;
+  var mel=[659.25,783.99,880,783.99,659.25,587.33,523.25,0,587.33,659.25,587.33,523.25,440,0,523.25,0,659.25,783.99,880,1046.5,880,783.99,659.25,0,587.33,523.25,587.33,659.25,523.25,0,0,0];
+  var roots=[130.81,110,87.31,98];
+  function ping(f,vol,dur){
+    var t=actx.currentTime;
+    [[1,1],[2,.25],[3.01,.08]].forEach(function(p){
+      var o=actx.createOscillator(),g=actx.createGain();o.type="sine";o.frequency.value=f*p[0];
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol*p[1],t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+      o.connect(g);g.connect(actx.destination);o.start(t);o.stop(t+dur+.05);
+    });
+  }
+  function tick(){
+    if(!on)return;
+    var f=mel[stp%mel.length];if(f)ping(f,.07,1.6);
+    if(stp%8===0)ping(roots[Math.floor(stp/8)%4],.09,3);
+    stp++;timer=setTimeout(tick,460);
+  }
+  $("music").addEventListener("click",function(){
+    try{
+      if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();
+      on=!on;
+      if(on){actx.resume();tick()}else{clearTimeout(timer)}
+      $("music").textContent=on?"♪ Music on":"♪ Music off";
+      $("music").setAttribute("aria-pressed",on?"true":"false");
+    }catch(e){$("music").hidden=true}
+  });
+
+  var db=null,uid=null,isOwner=false,filter="all";
+  var letters=[],status={},replies={},myDoc=null,myReply=null,openReply={};
+
+  function h(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+  function fmt(ts){try{return new Date(ts).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})}catch(e){return ""}}
+  function say(text,bad){var s=$("status");s.textContent="";if(text)s.appendChild(h("div","msg"+(bad?" err":""),text))}
+
+  try{var saved=localStorage.getItem("santa-name");if(saved)$("name").value=saved}catch(e){}
+  $("text").addEventListener("input",function(){$("count").textContent=$("text").value.length+" / 4000"});
+
+  /* ---------- sending ---------- */
+  function playSend(){return new Promise(function(res){
+    if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){res();return}
+    var st=$("stage");
+    st.classList.add("s1");
+    setTimeout(function(){st.classList.remove("s1");st.classList.add("s2")},650);
+    setTimeout(function(){st.classList.remove("s2");st.classList.add("s3")},1500);
+    setTimeout(function(){st.classList.remove("s3");st.classList.add("s4");res();setTimeout(function(){st.classList.remove("s4")},750)},2350);
+  })}
+  $("send").addEventListener("click",async function(){
+    var name=$("name").value.trim(),text=$("text").value.trim();
+    if(!db||!uid){say("Sending isn’t available right now. Ask Santa to give you access to this page.",true);return}
+    if(!name){say("Please add your name.",true);return}
+    if(text.length<3){say("Your letter looks empty. Write a little something for Santa.",true);return}
+    $("send").disabled=true;
+    try{
+      var ref=db.doc("letters/"+uid);var snap=await ref.get();
+      var items=(snap.exists&&snap.data().items)||[];
+      items=items.concat([{id:Date.now().toString(36),text:text,ts:Date.now()}]);
+      await ref.set({name:name,items:items});
+      try{localStorage.setItem("santa-name",name)}catch(e){}
+      $("text").value="";$("count").textContent="0 / 4000";
+      say("");
+      await playSend();
+      say("Sent. Your letter is on its way to the North Pole.");
+    }catch(e){say("Something went wrong. Please try again.",true)}
+    $("send").disabled=false;
+  });
+
+  function renderMine(){
+    var box=$("mine");box.textContent="";
+    var items=(myDoc&&myDoc.items)||[];
+    if(myReply){var s=h("div","sect");s.appendChild(h("p","cap","Santa wrote back"));s.appendChild(h("div","reply",myReply.text));box.appendChild(s)}
+    if(!items.length)return;
+    var c=h("div","sect");c.appendChild(h("p","cap","Your sent letters"));
+    items.slice().reverse().forEach(function(it){
+      var d=h("div","item");d.appendChild(h("div","meta",fmt(it.ts)));d.appendChild(h("div","letter",it.text));c.appendChild(d)});
+    box.appendChild(c);
+  }
+
+  /* ---------- Santa's desk ---------- */
+  function flat(){
+    var out=[];
+    letters.forEach(function(d){(d.items||[]).forEach(function(it){
+      var key=d.uid+"__"+it.id,st=status[key]||{};
+      out.push({key:key,uid:d.uid,id:it.id,name:d.name||"A friend",text:it.text,ts:it.ts,read:!!st.read,star:!!st.star});
+    })});
+    out.sort(function(a,b){return b.ts-a.ts});return out;
+  }
+  async function setStatus(l,patch){
+    var cur=status[l.key]||{};var next={read:!!cur.read,star:!!cur.star};for(var k in patch)next[k]=patch[k];
+    try{await db.doc("santa/"+l.key).set(next)}catch(e){}
+  }
+  var confirmKey=null;
+  async function remove(l){
+    if(confirmKey!==l.key){confirmKey=l.key;renderDesk();setTimeout(function(){if(confirmKey===l.key){confirmKey=null;renderDesk()}},4000);return}
+    confirmKey=null;
+    try{
+      var ref=db.doc("letters/"+l.uid);var s=await ref.get();if(!s.exists)return;
+      var d=s.data();var items=(d.items||[]).filter(function(x){return x.id!==l.id});
+      if(items.length)await ref.set({name:d.name,items:items});else await ref.delete();
+      await db.doc("santa/"+l.key).delete();
+    }catch(e){}
+  }
+  async function sendReply(l,text){
+    text=text.trim();if(!text)return;
+    try{await db.doc("replies/"+l.uid).set({text:text,ts:Date.now()});openReply[l.uid]=false;renderDesk()}catch(e){}
+  }
+  function btn(label,fn,ghost){var b=h("button","btn sm"+(ghost?" ghost":""),label);b.onclick=fn;return b}
+  function renderDesk(){
+    var all=flat();
+    var st=$("stats");st.textContent="";
+    [[all.length,"letters"],[all.filter(function(x){return !x.read}).length,"new"],[all.filter(function(x){return x.star}).length,"starred"]].forEach(function(t){
+      var s=h("span");s.appendChild(h("b",null,String(t[0])));s.appendChild(document.createTextNode(t[1]));st.appendChild(s)});
+    var list=$("list");var scroll=window.scrollY;
+    var fa=document.activeElement,focusedId=fa&&fa.dataset&&fa.dataset.rid,kept=focusedId?fa.value:null;
+    list.textContent="";
+    var shown=all.filter(function(l){return filter==="all"||(filter==="new"&&!l.read)||(filter==="star"&&l.star)});
+    if(!shown.length){list.appendChild(h("div","empty",all.length?"Nothing in this view.":"No letters yet. Share the link and the mail will start arriving."));return}
+    shown.forEach(function(l){
+      var c=h("div","item"+(l.read?"":" new"));
+      var m=h("div","meta");m.appendChild(h("strong",null,(l.star?"★ ":"")+l.name));m.appendChild(h("span",null,fmt(l.ts)));c.appendChild(m);
+      c.appendChild(h("div","letter",l.text));
+      var rp=replies[l.uid];
+      if(rp){var r=h("div","reply");r.appendChild(h("b",null,"Your reply"));r.appendChild(document.createTextNode(rp.text));c.appendChild(r)}
+      var a=h("div","actions");
+      a.appendChild(btn(l.read?"Mark as new":"Mark as read",function(){setStatus(l,{read:!l.read})},true));
+      a.appendChild(btn(l.star?"Unstar":"Star",function(){setStatus(l,{star:!l.star})},true));
+      a.appendChild(btn(rp?"Edit reply":"Reply",function(){openReply[l.uid]=!openReply[l.uid];renderDesk()},true));
+      a.appendChild(btn(confirmKey===l.key?"Tap again to delete":"Delete",function(){remove(l)},true));
+      c.appendChild(a);
+      if(openReply[l.uid]){
+        var ta=h("textarea","dtext");ta.maxLength=1000;ta.placeholder="Write back to "+l.name+"…";ta.dataset.rid=l.uid;ta.value=rp?rp.text:"";
+        if(focusedId===l.uid&&kept!=null)ta.value=kept;
+        c.appendChild(ta);
+        var sb=btn("Send reply",function(){sendReply(l,ta.value)});sb.style.marginTop="8px";c.appendChild(sb);
+      }
+      list.appendChild(c);
+    });
+    window.scrollTo(0,scroll);
+  }
+
+  $("filters").addEventListener("click",function(e){var f=e.target.dataset&&e.target.dataset.f;if(!f)return;filter=f;
+    Array.prototype.forEach.call($("filters").children,function(b){b.classList.toggle("on",b.dataset.f===f)});renderDesk()});
+
+  function setView(v){$("desk").hidden=v!=="desk";$("write").hidden=v!=="write";
+    $("tabDesk").classList.toggle("on",v==="desk");$("tabWrite").classList.toggle("on",v==="write");
+    $("sub").textContent=v==="desk"?"Your mailbox from the North Pole. Only you can see these letters.":"Write your letter and send it to the North Pole."}
+  $("tabDesk").onclick=function(){setView("desk")};
+  $("tabWrite").onclick=function(){setView("write")};
+
+  /* ---------- connect ---------- */
+  async function start(){
+    var user=null;
+    try{user=await claude.use("user")}catch(e){}
+    try{db=await claude.use("db")}catch(e){}
+    try{isOwner=user?!!(await user.isOwner()):false}catch(e){}
+    try{uid=user?await user.id():null}catch(e){}
+    if(!db){say("Sending isn’t available right now. Ask Santa to give you access to this page.",true);return}
+    if(uid){
+      db.doc("letters/"+uid).onSnapshot(function(s){myDoc=s.exists?s.data():null;renderMine()},function(){});
+      db.doc("replies/"+uid).onSnapshot(function(s){myReply=s.exists?s.data():null;renderMine()},function(){});
+    }
+    if(isOwner){
+      $("tabs").hidden=false;setView("desk");
+      db.collection("letters").onSnapshot(function(q){letters=q.docs.map(function(d){var x=d.data();return {uid:d.id,name:x.name,items:x.items||[]}});renderDesk()},function(){});
+      db.collection("santa").onSnapshot(function(q){status={};q.docs.forEach(function(d){status[d.id]=d.data()});renderDesk()},function(){});
+      db.collection("replies").onSnapshot(function(q){replies={};q.docs.forEach(function(d){replies[d.id]=d.data()});renderDesk()},function(){});
+    }
+  }
+  start();
+})();
+</script>
+</body>
+</html>
